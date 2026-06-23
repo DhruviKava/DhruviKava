@@ -1,5 +1,6 @@
-<h1 align="center">Hi 👋, I'm Dhruvi Kava</h1>
-<p align="center">Software Developer · India</p>
+<h1 align="center">Hi 👋, I'm </h1>
+<img width="1800" height="520" alt="profile-banner" src="https://github.com/user-attachments/assets/2bbe1952-0138-4337-8240-d14e9ba4f9bc" />
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhruvikava/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
